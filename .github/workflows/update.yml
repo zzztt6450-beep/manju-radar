@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update:
@@ -41,3 +42,39 @@ jobs:
             git commit -m "data: auto update $(date +%F)"
             git push
           fi
+
+      # 抓取失败以前是静默的：只有打开 App 看数据日期才会发现。
+      # 现在失败会开一个 issue，手机上能收到通知。
+      - name: 抓取失败时开 issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "数据管道失败 $(date +%F)" \
+            --body "自动抓取在 $(date '+%F %H:%M') UTC 失败，data.json 未更新。
+
+          日志：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+          常见原因：某个源改版 / 正文抽取失败 / LLM 额度用尽。单源失败会自动跳过，所有源都失败才会走到这里。" || true
+
+      # GitHub 的免费 cron 会延迟，偶尔整次跳过（历史上 12-04、12-07 就没跑）。
+      # 这一步把「数据到底放了多久」变成可见的数字，超过 6 天就开 issue。
+      - name: 新鲜度自检
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, datetime, subprocess
+          d = json.load(open('data.json', encoding='utf-8'))
+          u = datetime.date.fromisoformat(d['updated'])
+          age = (datetime.date.today() - u).days
+          print(f'data.json updated={d["updated"]} 已过去 {age} 天')
+          if age > 6:
+              body = (f'data.json 已经 {age} 天没更新（updated={d["updated"]}）。\n\n'
+                      '定时任务是每 3 天一次，超过 6 天说明有运行被跳过或连续失败。\n'
+                      '处理：打开 Actions 页面手动 Run workflow 一次。')
+              subprocess.run(['gh', 'issue', 'create',
+                              '--title', f'数据已 {age} 天未更新',
+                              '--body', body], check=False)
+          PY
