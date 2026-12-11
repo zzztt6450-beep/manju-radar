@@ -1,15 +1,14 @@
 /* 漫剧雷达 · 应用外壳缓存
    规则只有两条：
    1. data.json 永远走网络，不缓存 —— 宁可打不开，也不给旧数据。
-   2. 外壳（HTML / 图标 / 纹理）网络优先，失败回落缓存 —— 断网至少能打开看到上一次的数据。
+   2. 外壳（HTML / 图标 / manifest）网络优先，失败回落缓存 —— 断网至少能打开看到上一次的数据。
    版本号一改，旧缓存会在下次激活时被清掉。 */
-const CACHE = 'manju-shell-v1';
+const CACHE = 'manju-shell-v2';
 const SHELL = [
   './',
   './index.html',
   './manifest.json',
-  './icon-192.png',
-  './assets/img/paper.webp'
+  './icon-192.png'
 ];
 
 self.addEventListener('install', function(e){
