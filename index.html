@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#34497A">
 <title>漫剧雷达 · 选题工作台</title>
 <link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#34497A">
+<link rel="icon" href="./icon-192.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -42,18 +42,23 @@ body{
   color:var(--ink);font-size:14px;line-height:1.6;
   display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px;
   -webkit-font-smoothing:antialiased;
-  background-color:#F4F3EF;
+  background-color:#EDECE5;
   background-image:
-    radial-gradient(circle at 16% 6%, rgba(59,84,156,.085), transparent 42%),
-    radial-gradient(circle at 88% 90%, rgba(169,116,31,.07), transparent 46%),
-    linear-gradient(rgba(28,35,33,.02) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(28,35,33,.02) 1px, transparent 1px);
+    radial-gradient(circle at 16% 6%, rgba(59,84,156,.07), transparent 42%),
+    radial-gradient(circle at 88% 90%, rgba(169,116,31,.06), transparent 46%),
+    linear-gradient(rgba(28,35,33,.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28,35,33,.018) 1px, transparent 1px);
   background-size:auto, auto, 28px 28px, 28px 28px;
   background-attachment:fixed;
 }
 .phone{
   width:100%;max-width:400px;height:min(840px,calc(100vh - 40px));
-  background:var(--bg) url('data:image/webp;base64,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') center/cover no-repeat;
+  background-color:var(--bg);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E"),
+    linear-gradient(180deg, rgba(255,255,255,.6), rgba(255,255,255,0) 32%),
+    radial-gradient(120% 58% at 50% -6%, rgba(59,84,156,.05), rgba(59,84,156,0) 64%);
+  background-size:140px 140px, auto, auto;
   border-radius:36px;overflow:hidden;
   display:flex;flex-direction:column;position:relative;
   box-shadow:0 32px 72px -24px rgba(20,40,34,.32),0 0 0 1px rgba(28,35,33,.06),inset 0 1px 0 rgba(255,255,255,.7);
@@ -428,6 +433,22 @@ select{appearance:none;background-image:url("data:image/svg+xml;charset=utf8,%3C
 .s-add{width:100%;padding:6px;background:none;border:1px dashed var(--line2);border-radius:6px;font-size:11px;color:var(--ink2);cursor:pointer;font-family:inherit}
 .mini .w{font-size:10px;color:var(--ink3);margin-top:5px;line-height:1.45}
 
+/* 制作卡点表 */
+.ms-row{display:flex;gap:6px;align-items:center;padding:7px 0;border-bottom:1px solid #F4F2EC}
+.ms-row:last-of-type{border-bottom:none}
+.ms-row .ms-n{width:78px;flex:none;font-size:11.5px;color:var(--ink2);line-height:1.25}
+.ms-row .ms-min,.ms-row .ms-ret{width:58px;flex:none;padding:6px 6px;font-size:11.5px;border-radius:6px;text-align:center}
+.ms-row .ms-note{flex:1;min-width:70px;padding:6px 8px;font-size:11.5px;border-radius:6px}
+
+/* 访谈记录 */
+.iv-row{padding:11px 0;border-bottom:1px solid #F4F2EC;cursor:pointer}
+.iv-row:last-child{border-bottom:none}
+.iv-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.iv-w{font-size:12.5px;font-weight:500}
+.iv-a{font-size:10px;color:var(--ink3);flex:none;font-variant-numeric:tabular-nums}
+.iv-q{font-size:11px;color:var(--ink2);line-height:1.62;margin-top:5px}
+.iv-q i{color:var(--ink3);font-style:normal}
+
 .foot{font-size:10.5px;color:var(--ink3);line-height:1.7;margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}
 </style>
 </head>
@@ -532,6 +553,7 @@ select{appearance:none;background-image:url("data:image/svg+xml;charset=utf8,%3C
         <span>共 <b id="projCount">0</b> 个项目</span>
         <button class="btn sm" id="addProj">新建</button>
       </div>
+      <div class="freshrow" id="backupRow"></div>
       <div id="projList"></div>
       <div class="foot">立项前先算一笔：60 集以上占在榜作品的 94%，集数不够很难吃到平台的中长剧激励。</div>
     </section>
@@ -751,8 +773,8 @@ const DATA_KEY = 'manju_radar_data';
 const KEY = 'manju_radar_v2';
 const S = {
   tab: 'radar', plat: 'hongguo', openId: null,
-  projects: [], clips: [], clipFilter: 'all', clipQuery: '',
-  detailId: null, remoteUrl: '', autoSync: true, lastSync: ''
+  projects: [], clips: [], interviews: [], clipFilter: 'all', clipQuery: '',
+  detailId: null, remoteUrl: '', autoSync: true, lastSync: '', backupAt: ''
 };
 
 function load(){
@@ -771,6 +793,7 @@ function load(){
     if (Array.isArray(d)) { S.projects = d; }
     else {
       S.projects = d.projects || [];
+      S.interviews = d.interviews || [];
       S.clips = d.clips || (d.reworks || []).map(function(r){
         return {
           id: r.id, projectId: r.projectId, ep: r.ep || 1,
@@ -783,7 +806,7 @@ function load(){
 }
 function persist(){
   try {
-    localStorage.setItem(KEY, JSON.stringify({ projects: S.projects, clips: S.clips }));
+    localStorage.setItem(KEY, JSON.stringify({ projects: S.projects, clips: S.clips, interviews: S.interviews || [] }));
   } catch (e) {}
 }
 
@@ -1085,10 +1108,12 @@ function dataAge(){
 
 function freshInfo(){
   const a = dataAge();
-  if (a <= 30) return { k:'ok', t:'新鲜', c:'#34497A', bg:'#EAEEF7', note:'一个月内校准过，可以按这些分数判断。' };
-  if (a <= 60) return { k:'warn', t:'偏旧', c:'#A9741F', bg:'#FAF1DF', note:'超过一个月没校准。题材轮动快，建议先看最新一期榜单再决定。' };
-  if (a <= 120) return { k:'old', t:'已过期', c:'#A5382F', bg:'#FBEAE7', note:'三个月以上没更新。这些分数只能当历史参照，不要直接拿去立项。' };
-  return { k:'dead', t:'已失效', c:'#A5382F', bg:'#FBEAE7', note:'数据已经是半年前的。这个行业题材周期通常只有 4—8 周，请务必重新校准。' };
+  // 阈值按题材周期定，不按「一个月」定。行业里一个题材的有效窗口是 4—8 周，
+  // 所以 3 周还是新鲜的，6 周就开始只能当参考，10 周以后基本只能当历史记录看。
+  if (a <= 21) return { k:'ok', t:'新鲜', c:'#34497A', bg:'#EAEEF7', note:'三周内更新过，可以按这些分数判断。' };
+  if (a <= 42) return { k:'warn', t:'偏旧', c:'#A9741F', bg:'#FAF1DF', note:'超过三周没更新。题材窗口只有 4—8 周，先看最新一期榜单再决定。' };
+  if (a <= 70) return { k:'old', t:'已过期', c:'#A5382F', bg:'#FBEAE7', note:'六周以上没更新，这个题材的窗口大概率已经走完一轮。分数只能当参照。' };
+  return { k:'dead', t:'已失效', c:'#A5382F', bg:'#FBEAE7', note:'十周以上没更新。别用这些分数立项，重新校准一次再回来。' };
 }
 
 function colOf(s){
@@ -1325,6 +1350,14 @@ function detailHtml(g, r){
       (s.why ? '<div class="w">' + esc(s.why) + '</div>' : '') + '</div>';
   }).join('');
 
+  // 样本量直接摆出来：一个题材 3 条样本算出来的分，和一个题材 20 条样本算出来的分，
+  // 置信度不是一回事。不写清楚，用户会把两者当同等证据。
+  const ss = g.samples || [];
+  const platSet = {};
+  ss.forEach(function(s){ if (s.p) platSet[s.p] = 1; });
+  const sampMeta = '<span class="jtag">' + ss.length + ' 条样本' +
+    (ss.length ? ' · ' + Object.keys(platSet).join('/') : '') + '</span>';
+
   const riskHtml = riskTexts(g).map(function(x){ return '<div class="risk">' + esc(fillVars(x, g)) + '</div>'; }).join('');
 
   const names = [
@@ -1336,8 +1369,8 @@ function detailHtml(g, r){
 
   const jAt = DATA.judgedAt || DATA.updated;
   const jAge = Math.max(0, Math.floor((Date.now() - new Date(jAt + 'T00:00:00').getTime()) / 86400000));
-  const judgeTag = '<span class="jtag' + (jAge > 60 ? ' warn' : '') + '">判断写于 ' + jAt +
-    (jAge > 60 ? '，已 ' + jAge + ' 天' : '') + '</span>';
+  const judgeTag = '<span class="jtag' + (jAge > 42 ? ' warn' : '') + '">判断写于 ' + jAt +
+    (jAge > 42 ? '，已 ' + jAge + ' 天' : '') + '</span>';
 
   let timing = '';
   const other = S.plat === 'hongguo' ? 'douyin' : 'hongguo';
@@ -1350,7 +1383,7 @@ function detailHtml(g, r){
   }
 
   return '<div class="dims">' + dimHtml + '</div>' +
-    '<div class="gsec">对标爆款</div><div class="mini3">' + sampleHtml + '</div>' +
+    '<div class="gsec">对标爆款' + sampMeta + '</div><div class="mini3">' + sampleHtml + '</div>' +
     '<div class="gsec">跨平台判断</div><div class="edge">' + esc(timing) + '</div>' +
     '<div class="gsec">差异化在哪</div><div class="edge" style="margin-top:0">' + esc(g.edge) + '</div>' +
     '<div class="gsec">风险' + judgeTag + '</div>' + riskHtml +
@@ -1379,7 +1412,8 @@ function saveSettings(){
     localStorage.setItem('manju_settings', JSON.stringify({
       remoteUrl: S.remoteUrl || '',
       autoSync: S.autoSync,
-      lastSync: S.lastSync || ''
+      lastSync: S.lastSync || '',
+      backupAt: S.backupAt || ''
     }));
   } catch (e) {}
 }
@@ -1389,6 +1423,7 @@ function loadSettings(){
     if (d.remoteUrl) S.remoteUrl = d.remoteUrl;
     if (d.autoSync === false) S.autoSync = false;
     if (d.lastSync) S.lastSync = d.lastSync;
+    if (d.backupAt) S.backupAt = d.backupAt;
   } catch (e) {}
 }
 
@@ -1400,6 +1435,8 @@ function stamp(){
 
 function renderData(){
   const fi = freshInfo();
+  const bk = backupInfo();
+  const sampTotal = DATA.genres.reduce(function(a, g){ return a + ((g.samples || []).length); }, 0);
   const box = document.getElementById('dataBody');
   if (!box) return;
 
@@ -1443,7 +1480,7 @@ function renderData(){
       '<div class="d-stats">' +
         '<div>已过去<b style="color:' + fi.c + '">' + dataAge() + ' 天</b></div>' +
         '<div>状态<b style="color:' + fi.c + '">' + fi.t + '</b></div>' +
-        '<div>样本<b>200 部</b></div>' +
+        '<div>样本<b>' + sampTotal + ' 条</b></div>' +
       '</div>' +
     '</div>' +
     '<div class="qmiss" style="background:' + fi.bg + ';color:' + fi.c + '">' + fi.note + '</div>' +
@@ -1468,6 +1505,28 @@ function renderData(){
         '<button class="btn ghost sm" id="exportBtn" style="flex:1">导出数据</button>' +
       '</div>' +
       (S.lastSync ? '<div style="font-size:10.5px;color:#939A96;margin-top:9px">上次同步：' + esc(S.lastSync) + '</div>' : '') +
+    '</div>' +
+
+    '<div class="card">' +
+      '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:9px">' +
+        '<span style="font-size:12px;color:#939A96">本地备份</span>' +
+        '<span style="font-size:10.5px;color:' + (bk.k === 'ok' ? '#2C5F8A' : '#A9741F') + '">' + bk.text + '</span>' +
+      '</div>' +
+      '<div style="font-size:11px;color:#939A96;line-height:1.7;margin-bottom:10px">题材数据丢了能重新抓，但你自己的项目、素材索引、访谈只存在这台设备的浏览器里——换手机、清缓存、卸载浏览器都会一起没掉。</div>' +
+      '<button class="btn" id="backupAllBtn">导出完整备份</button>' +
+      '<div style="font-size:10.5px;color:#939A96;line-height:1.65;margin-top:8px">备份含项目 / 素材 / 访谈 / 手动校准，不含视频文件（太大）。恢复后详情页重新选一次原片，打点不会丢。</div>' +
+      '<div style="display:flex;gap:8px;margin-top:12px">' +
+        '<button class="btn ghost sm" id="backupPick" style="flex:1">从文件恢复</button>' +
+        '<input type="file" id="backupFile" accept=".json,application/json" style="display:none">' +
+        '<button class="btn ghost sm" id="backupPasteToggle" style="flex:1">粘贴 JSON</button>' +
+      '</div>' +
+      '<div id="backupPasteBox" style="display:none;margin-top:10px">' +
+        '<textarea id="backupIn" style="min-height:88px;font-size:11px" placeholder="把 manju-backup-*.json 的内容粘进来"></textarea>' +
+        '<div style="display:flex;gap:8px;margin-top:8px">' +
+          '<button class="btn ghost sm" id="restoreMerge" style="flex:1">合并恢复</button>' +
+          '<button class="btn ghost sm" id="restoreReplace" style="flex:1">覆盖恢复</button>' +
+        '</div>' +
+      '</div>' +
     '</div>' +
 
     '<div class="card">' +
@@ -1498,6 +1557,26 @@ function renderData(){
     S.autoSync = !S.autoSync;
     saveSettings();
     renderData();
+  });
+
+  document.getElementById('backupAllBtn').addEventListener('click', exportAll);
+  document.getElementById('backupPick').addEventListener('click', function(){
+    document.getElementById('backupFile').click();
+  });
+  document.getElementById('backupFile').addEventListener('change', function(){
+    readBackupFile(this, 'backupIn');
+    document.getElementById('backupPasteBox').style.display = '';
+  });
+  document.getElementById('backupPasteToggle').addEventListener('click', function(){
+    const b = document.getElementById('backupPasteBox');
+    b.style.display = b.style.display === 'none' ? '' : 'none';
+    if (b.style.display === '') document.getElementById('backupIn').focus();
+  });
+  document.getElementById('restoreMerge').addEventListener('click', function(){
+    importAll(document.getElementById('backupIn').value.trim(), 'merge');
+  });
+  document.getElementById('restoreReplace').addEventListener('click', function(){
+    importAll(document.getElementById('backupIn').value.trim(), 'replace');
   });
 
   box.onclick = function(e){
@@ -1563,6 +1642,9 @@ function saveCalib(){
     });
     if (arr.length) g.samples = arr;
 
+    // 打上校准时间戳：远端同步回来时，靠它判断该保留哪一边的数字
+    g._calibAt = new Date().toISOString().slice(0, 10);
+
     n++;
   });
   DATA.updated = new Date().toISOString().slice(0, 10);
@@ -1599,6 +1681,174 @@ function importJson(){
   }
 }
 
+/* ---------- 本地备份：把设备里的东西搬出来 ----------
+   题材数据是公共的，丢了能重新抓；项目、素材索引、访谈是你自己的，
+   只存在 localStorage / IndexedDB 里，没有任何云端副本。
+   所以导出一个 JSON 存到网盘，是唯一能防「清缓存全没」的动作。 */
+function backupInfo(){
+  if (!S.backupAt) return { k: 'warn', text: '还没备份过', days: null };
+  const t = new Date(S.backupAt).getTime();
+  if (isNaN(t)) return { k: 'warn', text: '还没备份过', days: null };
+  const days = Math.max(0, Math.floor((Date.now() - t) / 86400000));
+  return {
+    k: days <= 14 ? 'ok' : 'warn',
+    days: days,
+    text: days === 0 ? '今天备份过' : (days + ' 天前备份')
+  };
+}
+
+function snapshot(){
+  return {
+    app: 'manju-radar', kind: 'full-backup', v: 2,
+    exportedAt: new Date().toISOString(),
+    projects: S.projects,
+    clips: S.clips,
+    interviews: S.interviews || [],
+    settings: { remoteUrl: S.remoteUrl || '', autoSync: !!S.autoSync, plat: S.plat },
+    data: DATA
+  };
+}
+
+function exportAll(){
+  const d = new Date();
+  const p2 = function(n){ return String(n).padStart(2, '0'); };
+  const name = 'manju-backup-' + d.getFullYear() + p2(d.getMonth() + 1) + p2(d.getDate()) + '.json';
+  const blob = new Blob([JSON.stringify(snapshot(), null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 3000);
+
+  S.backupAt = d.toISOString();
+  saveSettings();
+  if (S.tab === 'data') renderData();
+  if (S.tab === 'project') renderProject();
+  toast('已导出 ' + name, 'ok');
+}
+
+function importAll(txt, mode){
+  let s = null;
+  try { s = JSON.parse(txt); }
+  catch (e) { alert('JSON 解析失败：' + e.message); return; }
+  if (!s || s.app !== 'manju-radar'){
+    alert('这不是漫剧雷达的备份文件。\n备份文件名形如 manju-backup-20261116.json。');
+    return;
+  }
+  const np = Array.isArray(s.projects) ? s.projects.length : 0;
+  const nc = Array.isArray(s.clips) ? s.clips.length : 0;
+  const ni = Array.isArray(s.interviews) ? s.interviews.length : 0;
+  if (!np && !nc && !ni && !(s.data && s.data.genres && s.data.genres.length)){
+    alert('备份里没有可恢复的内容。');
+    return;
+  }
+
+  if (mode === 'replace'){
+    if (!confirm('覆盖恢复\n\n现在的 ' + S.projects.length + ' 个项目、' + S.clips.length + ' 条素材、' + (S.interviews || []).length + ' 条访谈，' +
+      '会被备份里的 ' + np + ' 个项目、' + nc + ' 条素材、' + ni + ' 条访谈替换。\n\n这一步不能撤销。继续？')) return;
+    S.projects = s.projects || [];
+    S.clips = s.clips || [];
+    S.interviews = s.interviews || [];
+    if (s.data && Array.isArray(s.data.genres) && s.data.genres.length) DATA = s.data;
+    if (s.settings){
+      if (s.settings.remoteUrl !== undefined) S.remoteUrl = s.settings.remoteUrl;
+      S.autoSync = s.settings.autoSync !== false;
+    }
+    alert('已恢复：' + np + ' 个项目、' + nc + ' 条素材、' + ni + ' 条访谈。\n视频文件不在备份里，详情页重新选一次原片即可，打点还在。');
+  } else {
+    const seenP = {};
+    S.projects.forEach(function(p){ seenP[p.id] = 1; });
+    const addP = (s.projects || []).filter(function(p){ return p && p.id && !seenP[p.id]; });
+    addP.forEach(function(p){ S.projects.push(p); });
+
+    const seenC = {};
+    S.clips.forEach(function(c){ seenC[c.id] = 1; });
+    const addC = (s.clips || []).filter(function(c){ return c && c.id && !seenC[c.id]; });
+    addC.forEach(function(c){ S.clips.push(c); });
+
+    const keyI = function(v){ return (v && v.who ? v.who : '') + '|' + (v && v.at ? v.at : ''); };
+    const seenI = {};
+    (S.interviews || []).forEach(function(v){ seenI[keyI(v)] = 1; });
+    const addI = (s.interviews || []).filter(function(v){ return v && !seenI[keyI(v)]; });
+    addI.forEach(function(v){ S.interviews.push(v); });
+
+    if (!addP.length && !addC.length && !addI.length){
+      alert('没有新增内容——备份里的项目和素材在当前设备上都已经存在。\n如果你的本意是用备份覆盖当前内容，选「覆盖恢复」。');
+      return;
+    }
+    alert('已合并：新增 ' + addP.length + ' 个项目、' + addC.length + ' 条素材、' + addI.length + ' 条访谈。\n已有的同名项目不会被覆盖。');
+  }
+
+  persist();
+  saveData();
+  saveSettings();
+  go(S.tab === 'detail' ? 'project' : S.tab);
+}
+
+function readBackupFile(input, targetId){
+  const f = input.files && input.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = function(){
+    const ta = document.getElementById(targetId);
+    if (ta) ta.value = String(r.result || '');
+    toast('已读取 ' + f.name, 'ok');
+  };
+  r.readAsText(f);
+  input.value = '';
+}
+
+/* 远端回来的数据是公共的，本地可能有手动校准过的数字。
+   以前是整包替换 —— 每次打开页面都会把校准悄悄冲掉，人还以为自己改的还在。
+   现在按题材合并：校准时间不早于远端这版 → 保留本地数字，只补远端的热度和文本。 */
+function mergeRemote(remote){
+  const today = new Date().toISOString().slice(0, 10);
+  const rUpd = remote.updated || today;
+  const localById = {};
+  DATA.genres.forEach(function(g){ localById[g.id] = g; });
+
+  let kept = 0;
+  const genres = remote.genres.map(function(rg){
+    const lg = localById[rg.id];
+    if (!lg) return rg;
+    const calib = lg._calibAt || '';
+    if (!calib || calib < rUpd) return rg;
+    kept++;
+    return {
+      id: rg.id,
+      name: rg.name || lg.name,
+      alias: rg.alias || lg.alias,
+      douyin: lg.douyin,
+      hongguo: lg.hongguo,
+      sequel: (rg.sequel === undefined ? lg.sequel : rg.sequel),
+      form: rg.form || lg.form,
+      samples: (lg.samples && lg.samples.length) ? lg.samples : (rg.samples || []),
+      risks: rg.risks || lg.risks,
+      edge: rg.edge || lg.edge,
+      naming: rg.naming || lg.naming,
+      _calibAt: calib
+    };
+  });
+
+  // 远端这一期没提到的题材不要顺手删掉：「没提到」不等于「不存在」
+  const inRemote = {};
+  genres.forEach(function(g){ inRemote[g.id] = 1; });
+  DATA.genres.forEach(function(g){ if (!inRemote[g.id]) genres.push(g); });
+
+  return {
+    kept: kept,
+    data: {
+      updated: rUpd,
+      benchmark: remote.benchmark || DATA.benchmark,
+      judgedAt: remote.judgedAt || remote.updated || DATA.judgedAt,
+      genres: genres
+    }
+  };
+}
+
 function syncRemote(silent){
   const url = S.remoteUrl;
   if (!url){ if (!silent) alert('先填一个端点地址'); return; }
@@ -1607,15 +1857,17 @@ function syncRemote(silent){
     .then(function(d){
       if (!d || !Array.isArray(d.genres)) throw new Error('返回的不是题材数据');
       if (!d.updated) d.updated = new Date().toISOString().slice(0, 10);
-      DATA = d;
+      const merged = mergeRemote(d);
+      DATA = merged.data;
       saveData();
       S.lastSync = stamp() + ' · 成功（' + d.updated + '）';
       saveSettings();
-      toast('数据已更新到 ' + d.updated, 'ok');
+      toast(merged.kept ? ('已更新到 ' + d.updated + '，保留 ' + merged.kept + ' 个校准') : ('数据已更新到 ' + d.updated), 'ok');
       updateBasis();
       renderRadar();
       if (S.tab === 'data') renderData();
-      if (!silent) alert('已更新到 ' + d.updated);
+      if (!silent) alert('已更新到 ' + d.updated +
+        (merged.kept ? '\n\n保留了你手动校准过的 ' + merged.kept + ' 个题材的在榜数与趋势（校准时间不早于这版数据）。' : ''));
     })
     .catch(function(e){
       S.lastSync = stamp() + ' · 失败';
@@ -1930,6 +2182,15 @@ function openDetail(id){
   go('detail');
 }
 
+/* 做一集的五个环节。卡点表按这个顺序记，和 W1 执行清单一致 */
+const STEPS = [
+  { k: 'script', n: '剧本 + 分镜' },
+  { k: 'role',   n: '角色定妆' },
+  { k: 'art',    n: '分镜出图' },
+  { k: 'video',  n: '生成视频' },
+  { k: 'edit',   n: '配音 + 剪辑' }
+];
+
 function renderDetail(){
   const p = S.projects.filter(function(x){ return x.id === S.detailId; })[0];
   const box = document.getElementById('detailBody');
@@ -1943,6 +2204,17 @@ function renderDetail(){
   const pass = has && Number(p.heat) >= bm.threshold;
   const clips = S.clips.filter(function(c){ return c.projectId === p.id; });
   const links = p.links || [];
+
+  const ms = p.milestones || {};
+  const msRows = STEPS.map(function(s){
+    const v = ms[s.k] || {};
+    return '<div class="ms-row" data-k="' + s.k + '">' +
+      '<div class="ms-n">' + s.n + '</div>' +
+      '<input class="ms-min" type="number" min="0" step="5" inputmode="numeric" placeholder="分钟" value="' + (v.min ? v.min : '') + '">' +
+      '<input class="ms-ret" type="number" min="0" inputmode="numeric" placeholder="重生" value="' + (v.retry ? v.retry : '') + '">' +
+      '<input class="ms-note" type="text" placeholder="卡在哪" value="' + esc(v.note || '') + '">' +
+    '</div>';
+  }).join('');
 
   const linkHtml = links.length
     ? links.map(function(l, i){
@@ -1996,6 +2268,16 @@ function renderDetail(){
         '<button class="btn ghost sm" id="importSrtBtn">导入字幕</button>' +
       '</div>' +
       clipHtml +
+    '</div>' +
+
+    '<div class="card">' +
+      '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">' +
+        '<span style="font-size:12px;color:#939A96">制作卡点</span>' +
+        '<span style="font-size:10.5px;color:#939A96">按一集填</span>' +
+      '</div>' +
+      '<div style="font-size:11px;color:#939A96;line-height:1.65;margin-bottom:10px">填「做一集」花了多少，不要填整部。复盘页会用这个数算单集工时——它就是「我知道一人剧组的真实成本」的证据。</div>' +
+      msRows +
+      '<button class="btn ghost sm" id="msSave" style="margin-top:12px;width:100%">保存卡点</button>' +
     '</div>';
 
   Array.prototype.forEach.call(box.querySelectorAll('.del'), function(b){
@@ -2024,6 +2306,21 @@ function renderDetail(){
 
   document.getElementById('editProjBtn').addEventListener('click', function(){ openModal(p.id); });
   document.getElementById('importSrtBtn').addEventListener('click', function(){ importSrtFlow(p); });
+
+  document.getElementById('msSave').addEventListener('click', function(){
+    const m = {};
+    let any = false;
+    Array.prototype.forEach.call(box.querySelectorAll('.ms-row'), function(r){
+      const k = r.getAttribute('data-k');
+      const min = parseInt(r.querySelector('.ms-min').value, 10) || 0;
+      const retry = parseInt(r.querySelector('.ms-ret').value, 10) || 0;
+      const note = r.querySelector('.ms-note').value.trim();
+      if (min || retry || note){ m[k] = { min: min, retry: retry, note: note }; any = true; }
+    });
+    p.milestones = any ? m : null;
+    persist();
+    toast(any ? '卡点已保存' : '卡点已清空', 'ok');
+  });
 
   bindClips(box);
   hydrateVideo(p);
@@ -2306,6 +2603,16 @@ function renderProject(){
   const box = document.getElementById('projList');
   document.getElementById('projCount').textContent = S.projects.length;
 
+  const bkRow = document.getElementById('backupRow');
+  if (bkRow){
+    const bk = backupInfo();
+    const col = bk.k === 'ok' ? '#2C5F8A' : '#A9741F';
+    bkRow.innerHTML = '<span class="dot" style="background:' + col + '"></span>' +
+      '<span>本地备份 · ' + bk.text + (S.projects.length ? '' : '（有项目之后再备份）') + '</span>' +
+      '<span class="go">去备份 →</span>';
+    bkRow.style.display = S.projects.length ? '' : 'none';
+  }
+
   if (!S.projects.length){
     box.innerHTML = '<div class="empty">' + ICO.project + '<b>还没有项目</b>点右上角「新建」记录你正在做的，<br>发布后回来填数据，复盘页会自动算命中率。' +
       '<div style="margin-top:18px"><button class="btn ghost sm" id="seedDemo">先载入示例数据看看</button></div></div>';
@@ -2438,9 +2745,56 @@ function closeModal(){
   editingId = null;
 }
 
+let editingInterview = null;
+function openInterviewModal(i){
+  modalKind = 'interview';
+  editingInterview = (i === undefined || isNaN(i)) ? null : i;
+  const v = editingInterview === null
+    ? { who: '', at: new Date().toISOString().slice(0, 10), q1: '', q2: '', q3: '' }
+    : (S.interviews[editingInterview] || {});
+
+  document.getElementById('modalTitle').textContent = editingInterview === null ? '记一次访谈' : '编辑访谈';
+  document.getElementById('modalSave').style.display = '';
+  document.getElementById('modalBody').innerHTML =
+    '<div class="fld"><label>访谈对象</label><input id="ivWho" placeholder="比如：做 AI 漫剧的小 A（小红书）" value="' + esc(v.who || '') + '"></div>' +
+    '<div class="fld"><label>日期</label><input id="ivAt" type="date" value="' + esc(v.at || '') + '"></div>' +
+    '<div class="fld"><label>上次选题是怎么定下来的</label><textarea id="ivQ1" style="min-height:62px">' + esc(v.q1 || '') + '</textarea></div>' +
+    '<div class="fld"><label>做完一集，最耗时间的是哪一步</label><textarea id="ivQ2" style="min-height:62px">' + esc(v.q2 || '') + '</textarea></div>' +
+    '<div class="fld"><label>用什么工具找参考和对标</label><textarea id="ivQ3" style="min-height:62px">' + esc(v.q3 || '') + '</textarea></div>' +
+    (editingInterview === null ? '' : '<div style="margin-top:14px"><button class="btn ghost" id="ivDel">删除这条</button></div>');
+
+  if (editingInterview !== null){
+    document.getElementById('ivDel').addEventListener('click', function(){
+      if (!confirm('删除这条访谈？')) return;
+      S.interviews.splice(editingInterview, 1);
+      persist(); closeModal(); renderReview();
+    });
+  }
+  document.getElementById('modal').classList.add('on');
+}
+
+function saveInterview(){
+  const who = document.getElementById('ivWho').value.trim();
+  if (!who){ document.getElementById('ivWho').focus(); return; }
+  const rec = {
+    who: who,
+    at: document.getElementById('ivAt').value || new Date().toISOString().slice(0, 10),
+    q1: document.getElementById('ivQ1').value.trim(),
+    q2: document.getElementById('ivQ2').value.trim(),
+    q3: document.getElementById('ivQ3').value.trim()
+  };
+  if (editingInterview === null) S.interviews.unshift(rec);
+  else S.interviews[editingInterview] = rec;
+  persist();
+  closeModal();
+  if (S.tab === 'review') renderReview();
+  toast('访谈已保存', 'ok');
+}
+
 function saveModal(){
   if (modalKind === 'clip'){ saveMark(); return; }
   if (modalKind === 'srt'){ saveSrt(); return; }
+  if (modalKind === 'interview'){ saveInterview(); return; }
   const name = document.getElementById('mName').value.trim();
   if (!name){ document.getElementById('mName').focus(); return; }
   const genreId = document.getElementById('mGenre').value;
@@ -2471,6 +2825,108 @@ function saveModal(){
 /* ============================================================
    复盘
    ============================================================ */
+function costStats(){
+  const list = [];
+  const perStep = {};
+  S.projects.forEach(function(p){
+    const m = p.milestones || {};
+    const keys = Object.keys(m).filter(function(k){
+      return m[k] && ((m[k].min || 0) || (m[k].retry || 0) || m[k].note);
+    });
+    if (!keys.length) return;
+    let min = 0, retry = 0;
+    keys.forEach(function(k){
+      min += m[k].min || 0;
+      retry += m[k].retry || 0;
+      perStep[k] = (perStep[k] || 0) + (m[k].min || 0);
+    });
+    if (!min) return;
+    list.push({ min: min, retry: retry, eps: Math.max(1, p.eps || 1) });
+  });
+  const n = list.length;
+  let sumMin = 0, sumRetry = 0, est = 0;
+  list.forEach(function(x){
+    sumMin += x.min;
+    sumRetry += x.retry;
+    est += x.min * x.eps;
+  });
+  return {
+    n: n,
+    perEp: n ? sumMin / n : 0,     // 分钟 / 集（只对有卡点数据的项目取平均）
+    retryAvg: n ? Math.round(sumRetry / n) : 0,
+    estTotal: est / 60,            // 小时（单集工时 × 各自集数，只是量级估算）
+    perStep: perStep,
+    sumMin: sumMin
+  };
+}
+
+function costCardHtml(){
+  const c = costStats();
+  if (!c.n){
+    return '<div class="card"><div class="sec-t" style="margin-top:0">真实成本</div>' +
+      '<div class="res-d">还没有卡点数据。去项目详情页填一张「制作卡点」表：<br>五个环节各花多少分钟、重生成几次、卡在哪。<br><br>' +
+      '填完这里会算单集工时和最耗时的环节。面试时说「我知道一人剧组的真实成本」，靠的就是这个数字。</div></div>';
+  }
+  const perEpH = c.perEp / 60;
+  const steps = STEPS.map(function(s){ return { n: s.n, v: c.perStep[s.k] || 0 }; })
+    .filter(function(x){ return x.v > 0; })
+    .sort(function(a, b){ return b.v - a.v; });
+  const top = steps[0];
+  const share = (top && c.sumMin) ? Math.round(top.v / c.sumMin * 100) : 0;
+
+  const barHtml = steps.map(function(s){
+    const pct = c.sumMin ? (s.v / c.sumMin * 100) : 0;
+    return '<div class="dist-row"><span class="dn">' + s.n + '</span>' +
+      '<span class="db"><i style="width:' + Math.max(2, pct).toFixed(0) + '%"></i></span>' +
+      '<span class="dv" style="width:34px">' + (s.v / c.sumMin * 100).toFixed(0) + '%</span></div>';
+  }).join('');
+
+  const verdict = perEpH >= 6
+    ? '第一次做超过 6 小时是正常的——时间基本耗在角色一致性和重生成上。连着三集还是这个数，说明有个环节没沉淀成固定模板。'
+    : '已经接近熟练工的水位（宣传里的「半小时一集」，是跑通流程之后的速度）。';
+
+  return '<div class="card"><div class="sec-t" style="margin-top:0">真实成本</div>' +
+    '<div class="d-stats" style="margin-top:4px;border-top:none;padding-top:0">' +
+      '<div>单集工时<b>' + perEpH.toFixed(1) + ' h</b></div>' +
+      '<div>按集数估算<b>' + c.estTotal.toFixed(0) + ' h</b></div>' +
+      '<div>平均重生<b>' + c.retryAvg + ' 次</b></div>' +
+    '</div>' +
+    '<div style="font-size:10.5px;color:#939A96;margin-top:8px;line-height:1.6">单集工时 = 你填的 ' + c.n +
+      ' 个项目的卡点均值（分钟折小时）；估算 = 单集工时 × 各自集数，只用来估量级。</div>' +
+    '<div style="margin-top:14px">' + barHtml + '</div>' +
+    (top ? '<div class="diag" style="background:var(--brand-soft);color:#2B3F73">最耗时间的是「' + top.n + '」，占 ' + share + '%。' + verdict + '</div>' : '');
+}
+
+function interviewCardHtml(){
+  const list = S.interviews || [];
+  const rows = list.map(function(v, i){
+    const q = [v.q1, v.q2, v.q3].filter(Boolean);
+    return '<div class="iv-row" data-i="' + i + '">' +
+      '<div class="iv-h"><span class="iv-w">' + esc(v.who) + '</span><span class="iv-a">' + esc(v.at || '') + '</span></div>' +
+      (q.length ? '<div class="iv-q"><i>选题怎么定的：</i>' + esc(v.q1 || '—') + '</div>' : '') +
+    '</div>';
+  }).join('');
+  return '<div class="card">' +
+    '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">' +
+      '<span class="sec-t" style="margin-top:0">用户访谈 · ' + list.length + ' 条</span>' +
+      '<button class="btn ghost sm" id="ivAdd">记一条</button>' +
+    '</div>' +
+    (list.length ? rows
+      : '<div class="res-d">找 3 个做过 AI 漫剧的人，只问三个问题：上次选题是怎么定的、做完一集最耗时间的是哪一步、用什么工具找参考和对标。<br><br>' +
+        '不要问「你需要什么功能」——人说不出来。问他们上次怎么做的，答案里才有真需求。</div>') +
+  '</div>';
+}
+
+function bindReviewExtras(){
+  const box = document.getElementById('reviewOut');
+  if (!box) return;
+  const add = box.querySelector('#ivAdd');
+  if (add) add.addEventListener('click', function(){ openInterviewModal(); });
+  Array.prototype.forEach.call(box.querySelectorAll('.iv-row'), function(el){
+    el.addEventListener('click', function(){ openInterviewModal(parseInt(el.getAttribute('data-i'), 10)); });
+  });
+}
+
 function renderReview(){
   const box = document.getElementById('reviewOut');
   const pubs = S.projects.filter(function(p){
@@ -2481,7 +2937,9 @@ function renderReview(){
     box.innerHTML = '<div class="empty">' + ICO.review + '<b>复盘还没有数据</b>先去「项目」记录一个，<br>发布后把' + DATA.benchmark[S.plat].label + '填回来，这里会自动算命中率。</div>' +
       '<div class="card"><div class="sec-t" style="margin-top:0">复盘在算什么</div>' +
       '<div class="res-d">你的项目里，有多少进了百强门槛（' + PLATN[S.plat] + '端 ' + DATA.benchmark[S.plat].threshold + DATA.benchmark[S.plat].unit + '）。<br><br>' +
-      '更重要的是偏科诊断：你反复选的题材，是不是恰好是机会指数最低的那几个。</div></div>';
+      '更重要的是偏科诊断：你反复选的题材，是不是恰好是机会指数最低的那几个。</div></div>' +
+      costCardHtml() + interviewCardHtml();
+    bindReviewExtras();
     return;
   }
 
@@ -2546,8 +3004,12 @@ function renderReview(){
     '</div>' +
     '<div class="card"><div class="sec-t" style="margin-top:0">题材分布</div><div class="dist">' + distHtml + '</div></div>' +
     diagHtml +
+    costCardHtml() +
     '<div class="card"><div class="sec-t" style="margin-top:0">下一步</div>' +
-      '<div class="res-d">' + nextStep() + '</div></div>';
+      '<div class="res-d">' + nextStep() + '</div></div>' +
+    interviewCardHtml();
+
+  bindReviewExtras();
 }
 
 function nextStep(){
@@ -2643,6 +3105,8 @@ function init(){
   document.getElementById('detailBack').addEventListener('click', function(){ go('project'); });
   document.getElementById('dataBack').addEventListener('click', function(){ go('radar'); });
   document.getElementById('freshRow').addEventListener('click', function(){ go('data'); });
+  const bkRowEl = document.getElementById('backupRow');
+  if (bkRowEl) bkRowEl.addEventListener('click', function(){ go('data'); });
   document.getElementById('playerClose').addEventListener('click', closePlayer);
   document.getElementById('markBtn').addEventListener('click', markMoment);
 
@@ -2678,6 +3142,14 @@ function init(){
 
   syncPlat();
   go('radar');
+}
+
+/* 壳可以离线，数据不行。sw.js 里 data.json 是硬性 no-store 的。
+   注册失败也不影响使用，所以静默 catch。 */
+if ('serviceWorker' in navigator && location.protocol === 'https:'){
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function(){});
+  });
 }
 
 init();
